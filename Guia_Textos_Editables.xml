@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GuiaTextosEditables>
+  <Fila>
+    <Seccion>1. Hello Bar</Seccion>
+    <Etiqueta>hello_bar.message</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>1. Hello Bar</Seccion>
+    <Etiqueta>hello_bar.whatsappText</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>1. Hello Bar</Seccion>
+    <Etiqueta>hello_bar.emailText</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>2. Menu Bar</Seccion>
+    <Etiqueta>menu.logoText</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>2. Menu Bar</Seccion>
+    <Etiqueta>nav.whatsappText</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>2. Menu Bar</Seccion>
+    <Etiqueta>nav.emailText</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>3. Hero Section</Seccion>
+    <Etiqueta>hero.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>3. Hero Section</Seccion>
+    <Etiqueta>hero.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>3. Hero Section</Seccion>
+    <Etiqueta>hero.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>3. Hero Section</Seccion>
+    <Etiqueta>hero.ctaText</Etiqueta>
+    <UsaIA>No</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.benefits_preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.benefits_title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.benefits_subtitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.benefit_item</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.form_title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.form_postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.whatsapp_btn</Etiqueta>
+    <UsaIA>No</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.prompt_text</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.field_placeholder</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>4. Contact Form</Seccion>
+    <Etiqueta>contact.submit_btn</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>5. Testimonials Section</Seccion>
+    <Etiqueta>testimonials.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>5. Testimonials Section</Seccion>
+    <Etiqueta>testimonials.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>5. Testimonials Section</Seccion>
+    <Etiqueta>testimonials.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>5. Testimonials Section</Seccion>
+    <Etiqueta>testimonial.quote</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>5. Testimonials Section</Seccion>
+    <Etiqueta>testimonial.name</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>5. Testimonials Section</Seccion>
+    <Etiqueta>testimonial.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>6. Services Section</Seccion>
+    <Etiqueta>services.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>6. Services Section</Seccion>
+    <Etiqueta>services.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>6. Services Section</Seccion>
+    <Etiqueta>services.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>6. Services Section</Seccion>
+    <Etiqueta>service_card.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>6. Services Section</Seccion>
+    <Etiqueta>service_card.description</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>6. Services Section</Seccion>
+    <Etiqueta>service_card.buttonText</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>7. Achievements Section</Seccion>
+    <Etiqueta>achievements.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>7. Achievements Section</Seccion>
+    <Etiqueta>achievements.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>7. Achievements Section</Seccion>
+    <Etiqueta>achievements.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>7. Achievements Section</Seccion>
+    <Etiqueta>achievement.value</Etiqueta>
+    <UsaIA>No</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>7. Achievements Section</Seccion>
+    <Etiqueta>achievement.description</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>8. Bonuses/Guarantees</Seccion>
+    <Etiqueta>bonuses.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>8. Bonuses/Guarantees</Seccion>
+    <Etiqueta>bonuses.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>8. Bonuses/Guarantees</Seccion>
+    <Etiqueta>bonuses.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>8. Bonuses/Guarantees</Seccion>
+    <Etiqueta>bonus.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>8. Bonuses/Guarantees</Seccion>
+    <Etiqueta>bonus.description</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>9. Rest Phrase Section</Seccion>
+    <Etiqueta>rest_phrase.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>9. Rest Phrase Section</Seccion>
+    <Etiqueta>rest_phrase.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>10. Team Section</Seccion>
+    <Etiqueta>team.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>10. Team Section</Seccion>
+    <Etiqueta>team.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>10. Team Section</Seccion>
+    <Etiqueta>team.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>10. Team Section</Seccion>
+    <Etiqueta>team.name</Etiqueta>
+    <UsaIA>No</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>10. Team Section</Seccion>
+    <Etiqueta>team.role</Etiqueta>
+    <UsaIA>No</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>10. Team Section</Seccion>
+    <Etiqueta>team.description</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>11. Comparison Table</Seccion>
+    <Etiqueta>comparison.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>11. Comparison Table</Seccion>
+    <Etiqueta>comparison.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>11. Comparison Table</Seccion>
+    <Etiqueta>comparison.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>11. Comparison Table</Seccion>
+    <Etiqueta>comparison.ourLabel</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>11. Comparison Table</Seccion>
+    <Etiqueta>comparison.theirLabel</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>11. Comparison Table</Seccion>
+    <Etiqueta>comparison.feature</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>12. FAQ Section</Seccion>
+    <Etiqueta>faq.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>12. FAQ Section</Seccion>
+    <Etiqueta>faq.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>12. FAQ Section</Seccion>
+    <Etiqueta>faq.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>12. FAQ Section</Seccion>
+    <Etiqueta>faq.question</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>12. FAQ Section</Seccion>
+    <Etiqueta>faq.answer</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>13. Contact Info Map</Seccion>
+    <Etiqueta>contact_info.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>13. Contact Info Map</Seccion>
+    <Etiqueta>contact_info.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>13. Contact Info Map</Seccion>
+    <Etiqueta>contact_info.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>13. Contact Info Map</Seccion>
+    <Etiqueta>contact_item.label</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>13. Contact Info Map</Seccion>
+    <Etiqueta>contact_item.value</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>14. Final CTA Section</Seccion>
+    <Etiqueta>final_cta.preTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>14. Final CTA Section</Seccion>
+    <Etiqueta>final_cta.title</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>14. Final CTA Section</Seccion>
+    <Etiqueta>final_cta.postTitle</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>14. Final CTA Section</Seccion>
+    <Etiqueta>final_cta.ctaText</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+  <Fila>
+    <Seccion>15. Footer</Seccion>
+    <Etiqueta>footer.copyright</Etiqueta>
+    <UsaIA>Si</UsaIA>
+  </Fila>
+</GuiaTextosEditables>
